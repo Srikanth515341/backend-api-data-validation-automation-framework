@@ -411,6 +411,3 @@ Software Quality Assurance Engineer
 Master's in Software Engineering – EPITA
 
 ---
-
-If you want, I can also show you **one more improvement recruiters love**:
-how to add **GitHub badges (build status, test count, Python version, etc.)** to make this README look like a **real senior QA automation repository**.
