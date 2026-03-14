@@ -1,0 +1,13 @@
+- id: 3001
+  title: YAML Book 1
+  description: YAML description 1
+  pageCount: 210
+  excerpt: YAML excerpt 1
+  publishDate: "2025-03-01T00:00:00.000Z"
+
+- id: 3002
+  title: YAML Book 2
+  description: YAML description 2
+  pageCount: 220
+  excerpt: YAML excerpt 2
+  publishDate: "2025-03-02T00:00:00.000Z"

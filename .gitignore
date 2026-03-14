@@ -1,0 +1,48 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Pytest / coverage / cache
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+
+# Allure reports
+reports/allure-results/
+reports/allure-report/
+
+# Logs
+logs/
+*.log
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Selenium / webdriver temp files
+*.tmp
+
+# Misc
+.idea/
